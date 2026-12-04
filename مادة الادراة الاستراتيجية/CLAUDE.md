@@ -51,6 +51,10 @@ This repository is one master's course of the user: **Strategic Management and D
   4. The first push opens a GitHub sign-in window in the browser (Git Credential Manager) — the **user signs in themself**; never type passwords or tokens.
   5. Confirm the repo is Private before pushing (ask the user to check if unsure). After that, commit and push after each change.
 
+## Short overview guide (`الملف التمهيدي للمادة.docx`)
+
+A 12-page Arabic overview of Ch 1–4 (made 4 Dec 2026, before the professor's notes of Sat 5 Dec): a light intro per chapter, the assignments he focused on (A4 figures), the important points from classmates' notes (⭐), memory keys, and blank boxes for lecture notes. Keep it **≤ 15 pages**. Built with docx-js (works in a cloud/Linux session, no Word needed): edit `_study_guide_source/intro_guide_build.js`, then `node _study_guide_source/intro_guide_build.js "<absolute path>/الملف التمهيدي للمادة.docx"`. After the professor's notes arrive, update the ⭐ marks and the content.
+
 ## Master study guide (`ملف الواجبات الشامل.docx`)
 
 The user calls it the most important file. For every assignment and revision question it has: chapter tag (blue = Ch1, green = Ch2, magenta = Ch3), the question + Arabic translation, "what the question wants", model answer with highlighted keywords, Arabic explanation, answer skeleton + memory key, idea links, exam warnings, self-test. Plus a chapter map, links table, memory keys, glossary, expected exam questions and a checklist.
