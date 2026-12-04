@@ -53,7 +53,7 @@ This repository is one master's course of the user: **Strategic Management and D
 
 ## Short overview guide (`الملف التمهيدي للمادة.docx`)
 
-A 12-page Arabic overview of Ch 1–4 (made 4 Dec 2026, before the professor's notes of Sat 5 Dec): a light intro per chapter, the assignments he focused on (A4 figures), the important points from classmates' notes (⭐), memory keys, and blank boxes for lecture notes. Keep it **≤ 15 pages**. Built with docx-js (works in a cloud/Linux session, no Word needed): edit `_study_guide_source/intro_guide_build.js`, then `node _study_guide_source/intro_guide_build.js "<absolute path>/الملف التمهيدي للمادة.docx"`. After the professor's notes arrive, update the ⭐ marks and the content.
+An 11-page Arabic overview of Ch 1–4 (title «الملخص التمهيدي لمقرر الإدارة الاستراتيجية»): intro per chapter, key assignments (A4 figures, A5), main concepts (⭐ = محوري), model answers, review summary and self-test questions. **Wording must stay formal**: no mention of the professor, classmates' notes or lectures; say «الفصل» not «تشابتر», «صفحة» not «سلايد»; answers are «إجابة نموذجية»; no blank note boxes. Keep it **≤ 15 pages**. Built with docx-js (works in a cloud/Linux session, no Word needed): edit `_study_guide_source/intro_guide_build.js`, then `node _study_guide_source/intro_guide_build.js "<absolute path>/الملف التمهيدي للمادة.docx"`. When new focus points arrive, update the ⭐ marks and content in the same formal wording.
 
 ## Master study guide (`ملف الواجبات الشامل.docx`)
 
