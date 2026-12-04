@@ -11,6 +11,12 @@ This repository is one master's course of the user: **Strategic Management and D
 - Textbook: Sapiro (2024), *Strategic Management: Fundamental Concepts for Decision Making and Strategy Execution*, Springer. The syllabus (`Master - ... .doc`) lists the weekly topics.
 - The professor's slide/chapter numbering does not follow the syllabus weeks exactly (his "Chapter 3" = Social Responsibility and Ethics, syllabus week 3). Syllabus topics still to come: Strategy Formulation — Situation Analysis and Business Strategy (wk 6) · Corporate Strategy (wk 7) · Strategy Implementation — Organizing for Action (wk 8) · **Midterm (wk 9)** · Staffing and Directing (wk 10) · Decision Making Process (wk 11) · Business and Competitive Strategy (wk 12) · Decision Support Systems (wk 13) · Leadership and Culture (wk 14) · Innovation and Strategic Change (wk 15) · **Final (wk 16)**.
 
+## Professor's exam focus (from classmates' notes, 4 Dec 2026)
+
+- **Ch 1:** the professor focused on the **last figure** (decision flowchart: Strategic Goal → Measure Current Situation → Collect Data and analyze → Reports → Decision Support → Top Management Choose best Strategy → Choose and Apply). It is Assignment 4 Q1.
+- **Ch 2:** focus on the **Corporate Structure figure** (Shareholders elect Board / Board answerable to shareholders; Board appoints and monitors Management / Management reports to Board; Management conducts business). It is Assignment 4 Q2.
+- **Ch 4 (Scanning the Environment, `Ch 4 - Scanning the Environment.pdf`, 15 slides):** slides **3, 5, 7, 12** marked important — STEEP external environment, Climate change: six business risks, Porter's competitive forces (+ other stakeholders as sixth force), Four strategic types (Defenders, Prospectors, Analyzers, Reactors). Slide 15: **Brainstorming** and **Expert opinion** marked important. Slide 4: Sustainability (الاستدامة).
+
 ## Other recurring requests
 
 - **Edugate Pre-Question / Post-Question screenshots (True/False):** answer first (**True** / **False** in bold), then the chapter, then a short Arabic reason tied to the slides, and point out any trap word (e.g. "only"). The two questions of a week are usually a mirrored pair.
@@ -36,7 +42,7 @@ This repository is one master's course of the user: **Strategic Management and D
 
 - Assignments 1–5 and the answered `Revision CH1, CH2` are solved and submitted (`واجبات محلولة/`). `بانتظار الارسال/` is empty (it only holds `.gitkeep`).
 - The study guide is up to date: Assignments 1–5, Revision CH1–CH2, and the week of 15–21 Nov Pre/Post-Question (39 pages).
-- Slides in the folder: Chapters 1–3 only. The syllabus says weeks 4–5 covered Environmental Scanning and Internal Scanning, whose slides are not in the folder — ask the user for them when a related assignment arrives.
+- Slides in the folder: Chapters 1–4 (Ch 4 added 4 Dec 2026 as PDF). The syllabus says weeks 4–5 covered Environmental Scanning and Internal Scanning, whose slides are not in the folder — ask the user for them when a related assignment arrives.
 - Next homework expected: Sunday 29 Nov 2026 (it would be Assignment 6).
 - **GitHub linking is NOT finished.** The user created a private repository on github.com. This folder is **not yet a git repository**, and Git is **not installed** on the PC (winget is available; GitHub Desktop is not installed). Waiting on the user for: (1) the repository URL, (2) approval to run `winget install Git.Git`. Then, in this folder:
   1. `git init -b main`, set **repo-local** `user.name "Ehsan Ahmed"` and `user.email "<github-username>@users.noreply.github.com"` (never the personal email), `git config core.quotepath false` (Arabic file names).

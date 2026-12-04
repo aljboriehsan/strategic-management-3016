@@ -8,7 +8,7 @@
 | المسار | المحتوى |
 |---|---|
 | `Assignment N.docx` | ملفات أسئلة الواجبات كما نزلت على Edugate |
-| `Ch 1.ppt` · `CH 2 updated.pptx` · `Chapter_3__7046 (1).pptx` | سلايدات التشابترات |
+| `Ch 1.ppt` · `CH 2 updated.pptx` · `Chapter_3__7046 (1).pptx` · `Ch 4 - Scanning the Environment.pdf` | سلايدات التشابترات |
 | `Master - ... .doc` | الخطة الدراسية (Syllabus) |
 | `Revision CH1, CH2.docx` | أسئلة المراجعة |
 | `ملف الواجبات الشامل.docx` | **أهم ملف**: كل الواجبات مع الحل النموذجي والشرح بالعربي وربطها بالتشابترات |
