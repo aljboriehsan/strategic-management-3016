@@ -222,14 +222,6 @@ add(
   new Paragraph({ bidirectional: true, alignment: AlignmentType.CENTER, spacing: { before: 200, after: 60 }, children: runs("الملف التمهيدي للمادة", { rtl: true, size: 48, bold: true, color: C.navy }) }),
   en("Strategic Management and Decision Making (7043016)", { center: true, size: 26, bold: true, color: C.ch2, after: 40 }),
   ar("مدخل خفيف لكل تشابتر · الواجبات التي ركّز عليها الدكتور · المهم من الملاحظات", { center: true, size: 20, color: C.grey, after: 160 }),
-  table([
-    ["", ""],
-    [{ c: "المدرّس", bold: true, fill: "EEF2F6" }, "د. أحمد الهناندة"],
-    [{ c: "يغطي", bold: true, fill: "EEF2F6" }, "Chapter 1 · Chapter 2 · Chapter 3 · Chapter 4"],
-    [{ c: "نوع الملف", bold: true, fill: "EEF2F6" }, "نسخة مبدئية لأخذ فكرة عن المادة، قبل ملاحظات محاضرة السبت 5/12/2026"],
-    [{ c: "آخر تحديث", bold: true, fill: "EEF2F6" }, "4/12/2026"],
-  ].slice(1), [2400, W - 2400], { noHeader: true }),
-  gap(140),
   box(C.warn, "قبل البدء", [
     bullet("هذا الملف للفكرة العامة فقط. الحلول الكاملة لكل الواجبات موجودة في «ملف الواجبات الشامل».", { after: 30 }),
     bullet("الدكتور يكتب أسئلة الامتحان غالباً **من الواجبات**، والامتحان **بالإنجليزية**.", { after: 30 }),
