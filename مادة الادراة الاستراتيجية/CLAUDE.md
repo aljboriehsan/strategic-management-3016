@@ -1,0 +1,68 @@
+# CLAUDE.md — Strategic Management course
+
+This repository is one master's course of the user: **Strategic Management and Decision Making** (course no. 7043016), taught by **Prof. Ahmad Hanandeh** (the user calls him دكتور احمد الهناندة). It is a **private** repo: it holds the professor's slides and the user's solved homework. Never make it public or share its contents.
+
+## Course facts
+
+- Lecture every **Saturday**. A new **online homework is released every Sunday** on Edugate (the university LMS). Edugate also has a short weekly True/False **Pre-Question** and **Post-Question** quiz; the user may send screenshots of those.
+- On Sundays (or when the latest week's homework is missing from the folder), remind the user to check Edugate for the new homework.
+- Grading: Midterm 30 · Homework 30 · Final 40. Midterm ≈ week 9 (around 12 Dec 2026), final ≈ week 16 (late Jan 2027). Exams are in English.
+- **The professor writes exam questions mainly from the homework.** Treat every assignment as exam material.
+- Textbook: Sapiro (2024), *Strategic Management: Fundamental Concepts for Decision Making and Strategy Execution*, Springer. The syllabus (`Master - ... .doc`) lists the weekly topics.
+- The professor's slide/chapter numbering does not follow the syllabus weeks exactly (his "Chapter 3" = Social Responsibility and Ethics, syllabus week 3). Syllabus topics still to come: Strategy Formulation — Situation Analysis and Business Strategy (wk 6) · Corporate Strategy (wk 7) · Strategy Implementation — Organizing for Action (wk 8) · **Midterm (wk 9)** · Staffing and Directing (wk 10) · Decision Making Process (wk 11) · Business and Competitive Strategy (wk 12) · Decision Support Systems (wk 13) · Leadership and Culture (wk 14) · Innovation and Strategic Change (wk 15) · **Final (wk 16)**.
+
+## Other recurring requests
+
+- **Edugate Pre-Question / Post-Question screenshots (True/False):** answer first (**True** / **False** in bold), then the chapter, then a short Arabic reason tied to the slides, and point out any trap word (e.g. "only"). The two questions of a week are usually a mirrored pair.
+- **Messages to the professor** (the user sends them on Microsoft Teams): formal, short Arabic, signed «إحسان أحمد», with a blank for the university ID. Draft only — the user sends it.
+- **A weekly reminder** runs on the user's Windows PC (Claude desktop app scheduled task `sunday-homework-reminder`, Sundays 18:00, read-only folder scan + Arabic status message). Do not create a second one; if the folder layout or path changes, its prompt must be updated with `update_scheduled_task`.
+
+## How the user wants answers
+
+- **Explanations, summaries, study help → Arabic**, keeping important terms in English (e.g. «الحوكمة — Corporate Governance»), so the English term is memorised for the exam.
+- **Homework answers → simple English, CEFR A2–B1**: short clear sentences, common words, no academic style. Under each question: a bold line `Answer:` then justified Times New Roman 12 paragraph(s). `واجبات محلولة/Assignment4_ Ehsan ahmed.docx` is the user's own model for tone.
+- If a question says "at least one full page", write about 6 paragraphs and check the answer really passes one page.
+- After solving, explain the solution in Arabic in chat, paragraph by paragraph, and say clearly which points are **not in the slides** (own examples or analysis).
+- Address the user with gender-neutral Arabic wording.
+
+## Folder conventions
+
+- Root: question files `Assignment N.docx`, slides, syllabus, `Revision CH1, CH2.docx`, and the master study guide `ملف الواجبات الشامل.docx`.
+- `بانتظار الارسال/` — solved but **not yet submitted**. A new solution goes here as a copy of the question file named `AssignmentN_ Ehsan ahmed.docx`. Never edit the original question file.
+- `واجبات محلولة/` — solved **and submitted**. Move a file here when the user says it was sent.
+- New material is dropped straight into the folder by the user: **re-scan the folder at the start of every session** (a new `Assignment N.docx` = a new homework to solve).
+
+## Current state (28 Nov 2026) and open items
+
+- Assignments 1–5 and the answered `Revision CH1, CH2` are solved and submitted (`واجبات محلولة/`). `بانتظار الارسال/` is empty (it only holds `.gitkeep`).
+- The study guide is up to date: Assignments 1–5, Revision CH1–CH2, and the week of 15–21 Nov Pre/Post-Question (39 pages).
+- Slides in the folder: Chapters 1–3 only. The syllabus says weeks 4–5 covered Environmental Scanning and Internal Scanning, whose slides are not in the folder — ask the user for them when a related assignment arrives.
+- Next homework expected: Sunday 29 Nov 2026 (it would be Assignment 6).
+- **GitHub linking is NOT finished.** The user created a private repository on github.com. This folder is **not yet a git repository**, and Git is **not installed** on the PC (winget is available; GitHub Desktop is not installed). Waiting on the user for: (1) the repository URL, (2) approval to run `winget install Git.Git`. Then, in this folder:
+  1. `git init -b main`, set **repo-local** `user.name "Ehsan Ahmed"` and `user.email "<github-username>@users.noreply.github.com"` (never the personal email), `git config core.quotepath false` (Arabic file names).
+  2. Check `git status` respects `.gitignore` (no `~$` files, no `_study_guide_source/out/`), then commit everything: "Initial commit: course materials, solved assignments, study guide".
+  3. `git remote add origin <URL>`, `git fetch origin`; if the remote already has commits (README/licence created on the website), merge with `git pull origin main --allow-unrelated-histories` and resolve (keep our README.md), then `git push -u origin main`.
+  4. The first push opens a GitHub sign-in window in the browser (Git Credential Manager) — the **user signs in themself**; never type passwords or tokens.
+  5. Confirm the repo is Private before pushing (ask the user to check if unsure). After that, commit and push after each change.
+
+## Master study guide (`ملف الواجبات الشامل.docx`)
+
+The user calls it the most important file. For every assignment and revision question it has: chapter tag (blue = Ch1, green = Ch2, magenta = Ch3), the question + Arabic translation, "what the question wants", model answer with highlighted keywords, Arabic explanation, answer skeleton + memory key, idea links, exam warnings, self-test. Plus a chapter map, links table, memory keys, glossary, expected exam questions and a checklist.
+
+**When a new assignment is solved, add it to the guide.** Do not edit the .docx by hand:
+
+1. Edit `_study_guide_source/guide_src.html`. Markers: `{AR}` `{ARB}` `{EN}` `{TAG}` `{H1}` `{H2}` `{H3}` `{TBL}` `{TD}`… (styles), `[[BOX:type|label]] … [[/BOX]]` with type q / want / ans / exp / skel / link / warn / test, `{{keyword}}` (yellow highlight), `[[CHn:detail]]` (chapter badge). Add the new section, then update the chapter map, the "big picture", the links table, memory keys, glossary, expected questions and checklist. Section headings are numbered by hand — renumber the later ones.
+2. Build (Windows + Microsoft Word, about 1–3 minutes):
+   `powershell -ExecutionPolicy Bypass -File _study_guide_source\build_guide.ps1 -Work _study_guide_source -BaseDocx "Assignment 1.docx"` (use absolute paths)
+3. Output goes to `_study_guide_source/out/` (git-ignored) with page previews `page_N.png`. Look at the previews, then copy `out/guide_out.docx` over `ملف الواجبات الشامل.docx`.
+4. In Arabic lines, write "and" instead of `&` between English words (Word reorders them).
+
+## Tooling notes (Windows PC of the user)
+
+- No Python. Microsoft Word and PowerPoint are installed: read and write Office files through PowerShell COM (`New-Object -ComObject Word.Application`).
+- On that PC Word's `SaveAs2`, `ExportAsFixedFormat` and printing to PDF **hang** when automated. Plain `Save()` works. To create a new .docx: copy an existing .docx to the new name, open it, change it, `Save()`. To see Word's real layout: render a page to PNG with `Selection.GoTo(1,1,page)` + `Bookmarks('\page').Range.EnhMetaFileBits`.
+- If a hidden WINWORD process hangs, stop only the one with an empty window title and delete its `~$` lock file. Only call `Quit()` if no documents were open before, so the user's own Word window is never closed.
+- PowerShell 5.1 mangles non-ASCII text in scripts: build Arabic file names from char codes, and read/write UTF-8 with `[IO.File]` and an explicit encoding.
+- **In a cloud / Linux session** (e.g. Claude Code on the web) there is no Word: the study guide cannot be built there. Edit .docx files with `python-docx` instead, keep the same answer format, and tell the user the guide must be rebuilt later on the Windows PC.
+- Once the repo is linked, commit and push after each change (or remind the user to) so the other devices get it. Before working, pull first.
+- The user's per-machine Claude memory (in `~/.claude/projects/...`) holds the same facts as this file; if a convention changes, update **this file** too, because only this file travels with the repo.
