@@ -17,6 +17,12 @@ This repository is one master's course of the user: **Strategic Management and D
 - **Ch 2:** focus on the **Corporate Structure figure** (Shareholders elect Board / Board answerable to shareholders; Board appoints and monitors Management / Management reports to Board; Management conducts business). It is Assignment 4 Q2.
 - **Ch 4 (Scanning the Environment, `Ch 4 - Scanning the Environment.pdf`, 15 slides):** slides **3, 5, 7, 12** marked important — STEEP external environment, Climate change: six business risks, Porter's competitive forces (+ other stakeholders as sixth force), Four strategic types (Defenders, Prospectors, Analyzers, Reactors). Slide 15: **Brainstorming** and **Expert opinion** marked important. Slide 4: Sustainability (الاستدامة).
 
+## Exam structure (voice note from a classmate, 5 Dec 2026; dialect transcription, so treat as likely, not certain)
+
+- One multiple-choice question.
+- Ch 1 and Ch 2: "explain the chapter" style questions; everything in these two chapters is important.
+- Ch 3 and Ch 4: two questions (10 marks) taken from **Revision 2** (`Revision 2 (Ch3, Ch4).jpg`, 12 questions). **Q2 (Friedman's view) is excluded** (crossed out). Q8 (societal environment STEEP + task environment Porter) points to Ch 4 slides 3 and 7. In Ch 3 and Ch 4 only the named slides/questions matter, not everything.
+
 ## Other recurring requests
 
 - **Edugate Pre-Question / Post-Question screenshots (True/False):** answer first (**True** / **False** in bold), then the chapter, then a short Arabic reason tied to the slides, and point out any trap word (e.g. "only"). The two questions of a week are usually a mirrored pair.
@@ -54,6 +60,10 @@ This repository is one master's course of the user: **Strategic Management and D
 ## Short overview guide (`الملف التمهيدي للمادة.docx`)
 
 An 11-page Arabic overview of Ch 1–4 (title «الملخص التمهيدي لمقرر الإدارة الاستراتيجية»): intro per chapter, key assignments (A4 figures, A5), main concepts (⭐ = محوري), model answers, review summary and self-test questions. **Wording must stay formal**: no mention of the professor, classmates' notes or lectures; say «الفصل» not «تشابتر», «صفحة» not «سلايد»; answers are «إجابة نموذجية»; no blank note boxes. Keep it **≤ 15 pages**. Built with docx-js (works in a cloud/Linux session, no Word needed): edit `_study_guide_source/intro_guide_build.js`, then `node _study_guide_source/intro_guide_build.js "<absolute path>/الملف التمهيدي للمادة.docx"`. When new focus points arrive, update the ⭐ marks and content in the same formal wording.
+
+## Comprehensive self-study guide (`الدليل الشامل للمقرر - الفصول 1-4.docx` + `.pdf`)
+
+About 30 pages, same formal wording rules as the overview guide. Per chapter: big picture → concepts step by step (Arabic + the English slide sentence) → model answers (whole-chapter essay for Ch 1/2, Revision 1 R1–R11, Revision 2 Q1–Q12, assignment figures) → self-test. Ends with the integrative Q12, 24 MCQs with a key, a memory-key summary and a checklist. Priority tags are written inline as `[[T:kind]]` (vhigh, high, imp, und, low, excl, extra, hw, rev). Build: `node _study_guide_source/full_guide_build.js "<absolute path>/الدليل الشامل للمقرر - الفصول 1-4.docx"`, then make the PDF with LibreOffice (`soffice --headless --convert-to pdf`, after `zip -d file.docx '*/'` on a copy).
 
 ## Master study guide (`ملف الواجبات الشامل.docx`)
 
