@@ -65,6 +65,10 @@ An 11-page Arabic overview of Ch 1–4 (title «الملخص التمهيدي ل
 
 About 30 pages, same formal wording rules as the overview guide. Per chapter: big picture → concepts step by step (Arabic + the English slide sentence) → model answers (whole-chapter essay for Ch 1/2, Revision 1 R1–R11, Revision 2 Q1–Q12, assignment figures) → self-test. Ends with the integrative Q12, 24 MCQs with a key, a memory-key summary and a checklist. Priority tags are written inline as `[[T:kind]]` (vhigh, high, imp, und, low, excl, extra, hw, rev). Build: `node _study_guide_source/full_guide_build.js "<absolute path>/الدليل الشامل للمقرر - الفصول 1-4.docx"`, then make the PDF with LibreOffice (`soffice --headless --convert-to pdf`, after `zip -d file.docx '*/'` on a copy).
 
+## Memorisation paragraphs (`فقرات الحفظ - الفصول 1-4.docx` + `.pdf`)
+
+One page per chapter: a formal Arabic paragraph (~200 words) that explains the chapter, then its English translation (CEFR A2–B1) with key terms highlighted. Build: `node _study_guide_source/memo_paragraphs_build.js "<absolute path>/فقرات الحفظ - الفصول 1-4.docx"`, PDF as above.
+
 ## Master study guide (`ملف الواجبات الشامل.docx`)
 
 The user calls it the most important file. For every assignment and revision question it has: chapter tag (blue = Ch1, green = Ch2, magenta = Ch3), the question + Arabic translation, "what the question wants", model answer with highlighted keywords, Arabic explanation, answer skeleton + memory key, idea links, exam warnings, self-test. Plus a chapter map, links table, memory keys, glossary, expected exam questions and a checklist.
