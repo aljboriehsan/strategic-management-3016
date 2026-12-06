@@ -78,6 +78,10 @@ Per chapter, a table of English keywords with their Arabic translation (34–40 
 
 One MP3 per chapter (8–9 min), formal Arabic narration with English terms read by an English voice. Offline TTS: Piper (`pip install piper-tts`, built-in Arabic tashkeel) with voices `ar_JO-kareem-medium` and `en_US-lessac-medium` from huggingface.co/rhasspy/piper-voices. Scripts: `_study_guide_source/audio/chN.txt`; build: `python synth.py chN.txt out.wav voices/`, then ffmpeg `loudnorm` → 64k mono MP3. The same scripts are printed in `نصوص الشرح الصوتي - الفصول 1-4.docx` (`node _study_guide_source/audio_scripts_build.js "<absolute path>/نصوص الشرح الصوتي - الفصول 1-4.docx"`); rebuild it whenever a script changes. Never attach Arabic prefixes to English words in the scripts (write «رأي Friedman», not «لـ Friedman»).
 
+## Complete English course notes (`Strategic Management - Complete Course Notes (English).docx/.pdf`)
+
+English-only, 57 pages: course map and exam structure; every slide of Ch 1–4 (slide text box + explanation + tables + figures + model answer + key terms + self-test); Assignments 1–5 with the submitted answers (full Nuqul case); Revision 1 and 2; Edugate Pre/Post; 24 MCQ + 12 T/F with keys; A–Z glossary; memory keys and checklist. Build: `node _study_guide_source/en_full_build.js "<absolute path>/Strategic Management - Complete Course Notes (English).docx"`, then LibreOffice → PDF. Sources: `_study_guide_source/figures/` (slide/assignment images) and `_study_guide_source/solved_answers.json` (paragraphs of the solved assignments). Update it when a new assignment or revision is added.
+
 ## Master study guide (`ملف الواجبات الشامل.docx`)
 
 The user calls it the most important file. For every assignment and revision question it has: chapter tag (blue = Ch1, green = Ch2, magenta = Ch3), the question + Arabic translation, "what the question wants", model answer with highlighted keywords, Arabic explanation, answer skeleton + memory key, idea links, exam warnings, self-test. Plus a chapter map, links table, memory keys, glossary, expected exam questions and a checklist.
