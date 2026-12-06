@@ -75,7 +75,7 @@ Per chapter, a table of English keywords with their Arabic translation (34–40 
 
 ## Audio explanations (`تسجيلات صوتية/شرح صوتي - الفصل N.mp3`)
 
-One MP3 per chapter (8–9 min), formal Arabic narration with English terms read by an English voice. Offline TTS: Piper (`pip install piper-tts`, built-in Arabic tashkeel) with voices `ar_JO-kareem-medium` and `en_US-lessac-medium` from huggingface.co/rhasspy/piper-voices. Scripts: `_study_guide_source/audio/chN.txt`; build: `python synth.py chN.txt out.wav voices/`, then ffmpeg `loudnorm` → 64k mono MP3. Never attach Arabic prefixes to English words in the scripts (write «رأي Friedman», not «لـ Friedman»).
+One MP3 per chapter (8–9 min), formal Arabic narration with English terms read by an English voice. Offline TTS: Piper (`pip install piper-tts`, built-in Arabic tashkeel) with voices `ar_JO-kareem-medium` and `en_US-lessac-medium` from huggingface.co/rhasspy/piper-voices. Scripts: `_study_guide_source/audio/chN.txt`; build: `python synth.py chN.txt out.wav voices/`, then ffmpeg `loudnorm` → 64k mono MP3. The same scripts are printed in `نصوص الشرح الصوتي - الفصول 1-4.docx` (`node _study_guide_source/audio_scripts_build.js "<absolute path>/نصوص الشرح الصوتي - الفصول 1-4.docx"`); rebuild it whenever a script changes. Never attach Arabic prefixes to English words in the scripts (write «رأي Friedman», not «لـ Friedman»).
 
 ## Master study guide (`ملف الواجبات الشامل.docx`)
 
