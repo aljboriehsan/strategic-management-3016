@@ -73,6 +73,10 @@ One page per chapter: a formal Arabic paragraph (~200 words) that explains the c
 
 Per chapter, a table of English keywords with their Arabic translation (34–40 terms each). Build: `node _study_guide_source/keywords_build.js "<absolute path>/المصطلحات الأساسية - الفصول 1-4.docx"`, PDF as above.
 
+## Audio explanations (`تسجيلات صوتية/شرح صوتي - الفصل N.mp3`)
+
+One MP3 per chapter (8–9 min), formal Arabic narration with English terms read by an English voice. Offline TTS: Piper (`pip install piper-tts`, built-in Arabic tashkeel) with voices `ar_JO-kareem-medium` and `en_US-lessac-medium` from huggingface.co/rhasspy/piper-voices. Scripts: `_study_guide_source/audio/chN.txt`; build: `python synth.py chN.txt out.wav voices/`, then ffmpeg `loudnorm` → 64k mono MP3. Never attach Arabic prefixes to English words in the scripts (write «رأي Friedman», not «لـ Friedman»).
+
 ## Master study guide (`ملف الواجبات الشامل.docx`)
 
 The user calls it the most important file. For every assignment and revision question it has: chapter tag (blue = Ch1, green = Ch2, magenta = Ch3), the question + Arabic translation, "what the question wants", model answer with highlighted keywords, Arabic explanation, answer skeleton + memory key, idea links, exam warnings, self-test. Plus a chapter map, links table, memory keys, glossary, expected exam questions and a checklist.
