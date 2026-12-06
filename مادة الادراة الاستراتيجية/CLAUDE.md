@@ -69,6 +69,10 @@ About 30 pages, same formal wording rules as the overview guide. Per chapter: bi
 
 One page per chapter: a formal Arabic paragraph (~200 words) that explains the chapter, then its English translation (CEFR A2–B1) with key terms highlighted. Build: `node _study_guide_source/memo_paragraphs_build.js "<absolute path>/فقرات الحفظ - الفصول 1-4.docx"`, PDF as above.
 
+## Key terms list (`المصطلحات الأساسية - الفصول 1-4.docx` + `.pdf`)
+
+Per chapter, a table of English keywords with their Arabic translation (34–40 terms each). Build: `node _study_guide_source/keywords_build.js "<absolute path>/المصطلحات الأساسية - الفصول 1-4.docx"`, PDF as above.
+
 ## Master study guide (`ملف الواجبات الشامل.docx`)
 
 The user calls it the most important file. For every assignment and revision question it has: chapter tag (blue = Ch1, green = Ch2, magenta = Ch3), the question + Arabic translation, "what the question wants", model answer with highlighted keywords, Arabic explanation, answer skeleton + memory key, idea links, exam warnings, self-test. Plus a chapter map, links table, memory keys, glossary, expected exam questions and a checklist.
